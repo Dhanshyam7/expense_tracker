@@ -1,0 +1,15 @@
+2026-04-06,Food,10.0,sinan@oksbi,sinan
+2026-04-06,Food,10.0,sinan@oksbi,si
+2026-04-06,Mess Bill,10.0,dhanshyam10@oksbi,ss
+2026-04-07,Petrol,100.0,dhanshyam10@oksbi,dhanshyam
+2026-04-07,Shopping,1000.0,ayshafahma33@okaxis,aysha
+2026-04-07,College Bill,7100.0,etresuary,aa
+2026-04-07,Food,250.0,berrryburst@okaxis,burryburst
+2026-04-07,Hostel Rent,2000.0,rajuthannimattom@oksbi,raju
+2026-04-07,Vehicle Maintenance,4000.0,purrakalhonda@ybl,honda
+2026-04-07,Petrol,100.0,indianoil@paytm,indianoil
+2026-04-07,Mess Bill,3500.0,ejomongeorge-1@okaxis,jomon
+2026-04-07,Food,600.0,ayshafahma33@okaxis,aysha
+2026-04-07,Petrol,500.0,indianoil@paytm,indianoil
+2026-04-07,Food,100.0,ayshafahma33@okaxis,aysha
+2026-04-07,Petrol,100.0,ayshafahma33@okaxis,aysha
